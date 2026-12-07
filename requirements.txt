@@ -1,6 +1,0 @@
-aiogram==3.22.0
-fastapi==0.115.12
-uvicorn[standard]==0.34.2
-httpx==0.28.1
-ccxt==4.4.86
-tzdata==2025.2
